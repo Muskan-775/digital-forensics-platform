@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Digital Forensics Platform</title>
+<link rel="stylesheet" href="/css/style.css?v=20260410-layout-refresh">
+</head>
+<body class="contact-page detail-page">
+  <div class="page-shell">
+    <header class="topbar compact site-header">
+      <a class="brand-lockup" href="/" aria-label="Digital Forensics Platform home">
+        <span class="brand-mark">DF</span>
+        <span class="brand-text">
+          <span class="brand-name">Digital Forensics</span>
+          <span class="brand-subtitle">Platform</span>
+        </span>
+      </a>
+      <nav class="topnav topnav-balanced" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/services">Services</a>
+        <a href="/labs">Tools</a>
+      </nav>
+      <a class="nav-cta" href="/login">Login</a>
+    </header>
+
+    <main class="content-stack">
+      <section class="glass-panel contact-stage">
+        <section class="page-intro">
+          <div class="panel-header">
+            <p class="section-tag">Contact</p>
+            <h1>Share case details and follow-ups.</h1>
+          </div>
+          <p class="content-copy">Send a clean case summary, keep message history linked to the signed-in account, and avoid cluttered contact screens.</p>
+        </section>
+
+        <section class="contact-layout">
+          <section class="glass-panel content-panel contact-primary-panel">
+            <div class="panel-header">
+              <p class="section-tag">Reach Out</p>
+              <h2>Send a message</h2>
+            </div>
+
+            <form class="contact-form" onsubmit="return validateForm()">
+              <label class="field-label" for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name">
+
+              <label class="field-label" for="email">Email</label>
+              <input type="email" id="email" placeholder="you@example.com">
+
+              <label class="field-label" for="msg">Message</label>
+              <textarea id="msg" rows="6" placeholder="Share the case type, evidence, or issue you want reviewed"></textarea>
+
+              <div class="action-row">
+                <button class="button primary" type="submit">Send Message</button>
+              </div>
+            </form>
+            <p id="contactStatus" class="status-line">Signed-in messages are linked to the active account email automatically.</p>
+          </section>
+        </section>
+      </section>
+
+      <footer class="site-footer">
+        <div>
+          <strong>Digital Forensics Platform</strong>
+          <p>Cleaner contact flow, better message history spacing, and aligned case intake fields.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/about">About</a>
+          <a href="/services">Services</a>
+          <a href="/register">Create Account</a>
+          <a href="/owner-reset">Owner Recovery</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/static/js/script.js?v=20260417-metadata-output"></script>
+</body>
+</html>

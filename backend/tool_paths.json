@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-04-20T07:50:02.826538+00:00",
+  "config_path": "C:\\Users\\sapra\\Downloads\\digital-forensics-platform\\backend\\tool_paths.json",
+  "tools": {
+    "autopsy": {
+      "name": "Autopsy",
+      "available": true,
+      "path": "C:\\Program Files\\Autopsy-4.22.1\\bin\\autopsy64.exe",
+      "status": "ready",
+      "hint": "Autopsy detected",
+      "env_var": "AUTOPSY_PATH",
+      "candidates": [
+        "C:\\Program Files\\Autopsy-4.22.1\\bin\\autopsy64.exe",
+        "C:\\Program Files\\Autopsy-4.22.1\\bin\\autopsy.exe",
+        "C:\\Program Files\\Autopsy\\bin\\autopsy64.exe",
+        "C:\\Program Files\\Autopsy\\bin\\autopsy.exe",
+        "autopsy64.exe",
+        "autopsy.exe",
+        "autopsy"
+      ]
+    },
+    "exiftool": {
+      "name": "ExifTool",
+      "available": true,
+      "path": "C:\\Users\\sapra\\AppData\\Local\\Programs\\ExifTool\\ExifTool.exe",
+      "status": "ready",
+      "hint": "ExifTool detected",
+      "env_var": "EXIFTOOL_PATH",
+      "candidates": [
+        "C:\\Users\\sapra\\AppData\\Local\\Programs\\ExifTool\\ExifTool.exe",
+        "C:\\ExifTool\\exiftool.exe",
+        "exiftool.exe",
+        "exiftool"
+      ]
+    },
+    "exiftool_gui": {
+      "name": "ExifTool GUI",
+      "available": true,
+      "path": "C:\\Users\\sapra\\AppData\\Local\\Programs\\jExifToolGUI\\jExifToolGUI.exe",
+      "status": "ready",
+      "hint": "ExifTool GUI detected",
+      "env_var": "EXIFTOOL_GUI_PATH",
+      "candidates": [
+        "C:\\Users\\sapra\\AppData\\Local\\Programs\\jExifToolGUI\\jExifToolGUI.exe",
+        "C:\\Program Files\\jExifToolGUI\\jExifToolGUI.exe",
+        "C:\\Program Files (x86)\\jExifToolGUI\\jExifToolGUI.exe",
+        "jExifToolGUI.exe"
+      ]
+    },
+    "strings": {
+      "name": "Strings",
+      "available": true,
+      "path": "C:\\Tools\\strings\\strings64.exe",
+      "status": "ready",
+      "hint": "Strings detected",
+      "env_var": "STRINGS_PATH",
+      "candidates": [
+        "C:\\Tools\\strings\\strings64.exe",
+        "C:\\Tools\\strings\\strings.exe",
+        "C:\\Users\\sapra\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Microsoft.Sysinternals.Strings_Microsoft.Winget.Source_8wekyb3d8bbwe\\strings64.exe",
+        "C:\\Users\\sapra\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Microsoft.Sysinternals.Strings_Microsoft.Winget.Source_8wekyb3d8bbwe\\strings.exe",
+        "C:\\Sysinternals\\strings.exe",
+        "strings.exe",
+        "strings"
+      ]
+    },
+    "tshark": {
+      "name": "Wireshark / TShark",
+      "available": true,
+      "path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "status": "ready",
+      "hint": "Wireshark / TShark detected",
+      "env_var": "TSHARK_PATH",
+      "candidates": [
+        "C:\\Program Files\\Wireshark\\tshark.exe",
+        "tshark.exe",
+        "tshark"
+      ]
+    },
+    "wireshark": {
+      "name": "Wireshark",
+      "available": true,
+      "path": "C:\\Program Files\\Wireshark\\Wireshark.exe",
+      "status": "ready",
+      "hint": "Wireshark detected",
+      "env_var": "WIRESHARK_PATH",
+      "candidates": [
+        "C:\\Program Files\\Wireshark\\Wireshark.exe",
+        "Wireshark.exe",
+        "wireshark.exe",
+        "wireshark"
+      ]
+    },
+    "hashdeep": {
+      "name": "Hashdeep",
+      "available": true,
+      "path": "C:\\Tools\\hashdeep\\md5deep-4.4\\hashdeep64.exe",
+      "status": "ready",
+      "hint": "Hashdeep detected",
+      "env_var": "HASHDEEP_PATH",
+      "candidates": [
+        "C:\\Tools\\hashdeep\\md5deep-4.4\\hashdeep64.exe",
+        "C:\\Tools\\hashdeep\\md5deep-4.4\\hashdeep.exe",
+        "C:\\Program Files\\hashdeep\\hashdeep64.exe",
+        "C:\\Program Files\\hashdeep\\hashdeep.exe",
+        "hashdeep64.exe",
+        "hashdeep.exe",
+        "hashdeep"
+      ]
+    },
+    "ftk_imager": {
+      "name": "FTK Imager",
+      "available": true,
+      "path": "C:\\Program Files\\AccessData\\FTK Imager\\FTK Imager.exe",
+      "status": "ready",
+      "hint": "FTK Imager detected",
+      "env_var": "FTK_IMAGER_PATH",
+      "candidates": [
+        "C:\\Program Files\\AccessData\\FTK Imager\\FTK Imager.exe",
+        "C:\\Users\\sapra\\Downloads\\digital-forensics-platform\\backend\\downloads\\FTK Imager.exe",
+        "C:\\Program Files\\Exterro\\FTK Imager\\FTK Imager.exe",
+        "C:\\Program Files\\Exterro\\FTK Imager Lite\\FTK Imager.exe",
+        "C:\\Program Files\\AccessData\\FTK Imager Lite\\FTK Imager.exe",
+        "C:\\Program Files (x86)\\Exterro\\FTK Imager\\FTK Imager.exe",
+        "C:\\Program Files (x86)\\Exterro\\FTK Imager Lite\\FTK Imager.exe",
+        "C:\\Program Files (x86)\\AccessData\\FTK Imager\\FTK Imager.exe",
+        "C:\\Program Files (x86)\\AccessData\\FTK Imager Lite\\FTK Imager.exe",
+        "FTK Imager.exe",
+        "ftkimager.exe",
+        "FTK Imager"
+      ]
+    },
+    "osforensics": {
+      "name": "OSForensics",
+      "available": true,
+      "path": "C:\\Users\\sapra\\AppData\\Local\\Programs\\OSForensics\\OSForensics.exe",
+      "status": "ready",
+      "hint": "OSForensics detected",
+      "env_var": "OSFORENSICS_PATH",
+      "candidates": [
+        "C:\\Users\\sapra\\AppData\\Local\\Programs\\OSForensics\\OSForensics.exe",
+        "C:\\Users\\sapra\\Downloads\\digital-forensics-platform\\backend\\downloads\\OSForensics.exe",
+        "C:\\Program Files\\OSForensics\\OSForensics.exe",
+        "C:\\Program Files (x86)\\OSForensics\\OSForensics.exe",
+        "OSForensics.exe",
+        "OSForensics"
+      ]
+    }
+  }
+}

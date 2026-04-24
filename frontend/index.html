@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Forensics Platform</title>
+<link rel="stylesheet" href="/css/style.css?v=20260410-layout-refresh">
+</head>
+<body class="home-page">
+<div class="page-shell home-shell">
+  <header class="topbar compact site-header">
+    <a class="brand-lockup" href="/" aria-label="Digital Forensics Platform home">
+      <span class="brand-mark">DF</span>
+      <span class="brand-text">
+        <span class="brand-name">Digital Forensics</span>
+        <span class="brand-subtitle">Platform</span>
+      </span>
+    </a>
+    <nav class="topnav topnav-balanced" aria-label="Primary">
+      <a href="/" class="active">Home</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/services">Services</a>
+      <a href="/labs">Tools</a>
+    </nav>
+    <a class="nav-cta" href="/login">Login</a>
+  </header>
+
+  <main class="content-stack home-main">
+    <section class="glass-panel page-intro home-hero-intro">
+      <div class="hero-copy">
+        <p class="section-tag">Digital Forensics Platform</p>
+        <h1>Upload evidence and review results faster.</h1>
+        <p>Open the dashboard and launch tools from one clean workspace.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="/dashboard">Open Dashboard</a>
+          <a class="button secondary" href="/services">View Services</a>
+          <button class="button ghost" id="refreshToolsButton" type="button">Refresh Status</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="glass-panel content-panel home-overview-panel">
+      <div class="panel-header">
+        <p class="section-tag">Quick Overview</p>
+        <h2>Core workflow highlights</h2>
+      </div>
+      <div class="intro-metrics home-intro-metrics">
+        <article class="metric-card">
+          <span>Evidence Intake</span>
+          <strong>Upload once</strong>
+          <p>Bring files in quickly and keep the workflow moving.</p>
+        </article>
+        <article class="metric-card">
+          <span>Dashboard</span>
+          <strong>Track progress</strong>
+          <p>See readiness, findings, and delivery in one place.</p>
+        </article>
+        <article class="metric-card">
+          <span>Tools</span>
+          <strong>Open workbenches</strong>
+          <p>Jump into dedicated forensic tools without layout clutter.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="glass-panel content-panel">
+      <div class="panel-header">
+        <p class="section-tag">Tools</p>
+        <h2>Live tool status</h2>
+      </div>
+      <div class="status-grid home-status-grid" id="toolCards"></div>
+    </section>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Digital Forensics Platform</strong>
+        <p>Modern evidence intake, aligned analysis, and cleaner tool access in one workspace.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/register">Create Account</a>
+        <a href="/owner-reset">Owner Recovery</a>
+      </div>
+    </footer>
+  </main>
+</div>
+<script src="/static/js/script.js?v=20260417-metadata-output"></script>
+</body>
+</html>

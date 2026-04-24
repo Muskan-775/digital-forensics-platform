@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Digital Forensics Platform</title>
+<link rel="stylesheet" href="/css/style.css?v=20260410-layout-refresh">
+</head>
+<body class="login-page detail-page">
+  <div class="page-shell">
+    <header class="topbar compact site-header">
+      <a class="brand-lockup" href="/" aria-label="Digital Forensics Platform home">
+        <span class="brand-mark">DF</span>
+        <span class="brand-text">
+          <span class="brand-name">Digital Forensics</span>
+          <span class="brand-subtitle">Platform</span>
+        </span>
+      </a>
+      <nav class="topnav topnav-balanced" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/services">Services</a>
+        <a href="/labs">Tools</a>
+      </nav>
+      <a class="nav-cta active" href="/login">Login</a>
+    </header>
+
+    <main class="content-stack">
+      <section class="glass-panel login-stage">
+        <section class="page-intro">
+          <div class="panel-header">
+            <p class="section-tag">Login</p>
+            <h1>Secure login for the protected workspace.</h1>
+          </div>
+          <p class="content-copy">Sign in once, keep the layout clean, and move straight into the dashboard or tool workspaces.</p>
+        </section>
+
+        <section class="auth-layout">
+          <section class="glass-panel auth-panel">
+            <div class="panel-header">
+              <p class="section-tag">Secure Access</p>
+              <h2>Sign in to continue</h2>
+            </div>
+
+            <div class="secure-chip">Protected with signed session cookies</div>
+
+            <form id="loginForm" class="contact-form">
+              <label class="field-label" for="loginUsername">Email</label>
+              <input type="email" id="loginUsername" autocomplete="username" placeholder="Enter your email address">
+
+              <label class="field-label" for="loginPassword">Password</label>
+              <input type="password" id="loginPassword" autocomplete="current-password" placeholder="Enter your password">
+
+              <div class="action-row">
+                <button class="button primary" type="submit">Login</button>
+                <a class="button ghost" href="/register">Create Account</a>
+                <a class="button ghost" href="/owner-reset">Owner Recovery</a>
+              </div>
+            </form>
+
+            <p id="loginStatus" class="status-line">Use your email and password to continue to the protected forensic tools.</p>
+            <p class="login-note">Owner access is linked to <strong>anshinfotech0427@gmail.com</strong>. Use <a class="tool-link" href="/owner-reset">Owner Recovery</a> on this computer if the owner password is unknown.</p>
+          </section>
+        </section>
+      </section>
+
+      <footer class="site-footer">
+        <div>
+          <strong>Digital Forensics Platform</strong>
+          <p>Secure access, consistent forms, and clean navigation across the protected frontend.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/register">Create Account</a>
+          <a href="/owner-reset">Owner Recovery</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/static/js/script.js?v=20260417-metadata-output"></script>
+</body>
+</html>

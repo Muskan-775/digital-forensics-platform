@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workbench | Digital Forensics Platform</title>
+<link rel="stylesheet" href="/css/style.css?v=20260420-workbench-cleanup-v2">
+</head>
+<body class="workbench-page detail-page">
+  <div class="page-shell">
+    <header class="topbar compact site-header">
+      <a class="brand-lockup" href="/" aria-label="Digital Forensics Platform home">
+        <span class="brand-mark">DF</span>
+        <span class="brand-text">
+          <span class="brand-name">Digital Forensics</span>
+          <span class="brand-subtitle">Platform</span>
+        </span>
+      </a>
+      <nav class="topnav topnav-balanced" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/services">Services</a>
+        <a href="/labs" class="active">Tools</a>
+      </nav>
+      <a class="nav-cta" href="/login">Login</a>
+    </header>
+
+    <main class="content-stack" id="toolWorkbench">
+      <section class="glass-panel page-intro">
+        <div class="panel-header">
+          <p class="section-tag" id="workbenchEyebrow">Tool Workspace</p>
+          <h1 id="workbenchTitle">Forensic tool platform</h1>
+        </div>
+        <p class="content-copy">Each workbench keeps evidence intake, tool launch controls, result output, and recent activity aligned in one place.</p>
+      </section>
+
+      <section class="glass-panel content-panel workbench-launch-panel" id="workbenchLaunchPanel" hidden>
+        <div class="panel-header">
+          <p class="section-tag">Direct Launch</p>
+          <h2 id="workbenchLaunchTitle">Launch the installed tool</h2>
+        </div>
+        <p class="content-copy" id="workbenchLaunchCopy">Opening the installed Windows tool from this workbench.</p>
+        <div class="action-row">
+          <button class="button primary" id="workbenchLaunchButton" type="button">Launch Tool</button>
+        </div>
+        <p id="workbenchLaunchStatus" class="status-line">Preparing desktop launch...</p>
+      </section>
+
+      <section class="glass-panel dashboard-hero">
+        <div class="hero-copy">
+          <p class="section-tag" id="workbenchEngine">Tool Engine</p>
+          <h2 id="workbenchHeadline">Loading workbench...</h2>
+          <p id="workbenchDescription">
+            This tool page supports its own format guidance, evidence intake, and launch workflow.
+          </p>
+        </div>
+        <div class="dashboard-meta">
+          <article class="metric-card">
+            <span>Tool Status</span>
+            <strong id="workbenchToolStatus">Checking...</strong>
+            <p id="workbenchToolHint">Waiting for backend tool detection.</p>
+          </article>
+          <article class="metric-card">
+            <span>Accepted Formats</span>
+            <strong id="workbenchFormatCount">0</strong>
+            <p>Tool-specific file extensions and evidence families.</p>
+          </article>
+          <article class="metric-card">
+            <span>Stored Evidence</span>
+            <strong id="workbenchEvidenceCount">0</strong>
+            <p>Recent SQLite evidence records available to reuse.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-layout workbench-layout-single">
+        <section class="glass-panel control-panel">
+          <div class="panel-header">
+            <p class="section-tag">Tool Intake</p>
+            <h2 id="workbenchActionTitle">Run tool workflow</h2>
+          </div>
+
+          <label class="field-label" for="toolFileInput">Upload new evidence</label>
+          <div class="workbench-file-picker">
+            <input type="file" id="toolFileInput" hidden>
+            <button class="workbench-file-trigger" id="workbenchFileTrigger" type="button">
+              <span class="workbench-file-trigger-copy">
+                <span class="workbench-file-trigger-title" id="workbenchFileName">Choose file</span>
+                <span class="workbench-file-trigger-hint" id="workbenchFileHint">Browse supported evidence formats</span>
+              </span>
+              <span class="workbench-file-trigger-arrow" aria-hidden="true"></span>
+            </button>
+            <button
+              class="workbench-format-toggle"
+              id="workbenchFormatToggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="workbenchFormatsPanel"
+            >
+              <span>Supported formats</span>
+              <span class="workbench-format-toggle-meta">
+                <span id="workbenchFormatToggleCount">0 formats</span>
+                <span class="workbench-format-toggle-arrow" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="workbench-format-panel" id="workbenchFormatsPanel" hidden>
+              <div class="format-strip" id="workbenchFormats"></div>
+            </div>
+          </div>
+
+          <label class="field-label" for="workbenchSourceInput">Or scan from URL / project path</label>
+          <input type="text" id="workbenchSourceInput" placeholder="Paste a remote URL or a project path such as backend/sample.pcap">
+
+          <div id="workbenchStoredEvidenceGroup">
+            <label class="field-label" for="workbenchEvidenceSelect">Or reuse stored database evidence</label>
+            <select id="workbenchEvidenceSelect">
+              <option value="">Select stored evidence</option>
+            </select>
+          </div>
+
+          <div class="workbench-inline-output-actions" id="workbenchInlineOutputActions" hidden>
+            <div class="field-label">Output Actions</div>
+          </div>
+
+          <div class="action-row">
+            <button class="button primary" id="workbenchPrimaryButton" type="button">Run Tool</button>
+            <button class="button ghost" id="workbenchSecondaryButton" type="button" hidden>Open Tool</button>
+            <button class="button secondary" id="workbenchWorkspaceButton" type="button" hidden>Launch Native Workspace</button>
+          </div>
+
+          <p id="workbenchStatus" class="status-line">Choose a file or stored evidence record.</p>
+        </section>
+      </section>
+
+      <section class="glass-panel content-panel" id="workbenchSummarySection">
+        <div class="panel-header">
+          <p class="section-tag">Workbench Summary</p>
+          <h2>Current result snapshot</h2>
+        </div>
+        <div class="summary-grid" id="workbenchSummaryGrid">
+          <article class="summary-card good">
+            <span>Status</span>
+            <strong>Ready</strong>
+          </article>
+          <article class="summary-card good">
+            <span>Tool</span>
+            <strong>Workbench</strong>
+          </article>
+          <article class="summary-card good">
+            <span>Evidence ID</span>
+            <strong>Not provided</strong>
+          </article>
+          <article class="summary-card good">
+            <span>File Type</span>
+            <strong>Not provided</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="glass-panel content-panel" id="workbenchOutputActionsSection">
+        <div class="panel-header">
+          <p class="section-tag">Output Actions</p>
+          <h2>Choose what to do with the latest result</h2>
+        </div>
+        <p class="content-copy">Generated output stays temporary in this browser session. You can save it as a file, refresh the panel to run the tool again, or display it on screen whenever you need it.</p>
+        <div id="workbenchOutputControls">
+          <div class="action-row">
+            <button class="button primary" id="workbenchSaveOutputButton" type="button" disabled>Save Output</button>
+            <button class="button secondary" id="workbenchRefreshOutputButton" type="button" disabled>Refresh</button>
+            <button class="button ghost" id="workbenchDisplayOutputButton" type="button" disabled>Display Output</button>
+          </div>
+          <p id="workbenchOutputActionStatus" class="status-line">Run the selected tool to prepare temporary output.</p>
+        </div>
+      </section>
+
+      <section class="glass-panel results-panel" id="workbenchPrimaryOutputPanel" hidden>
+        <div class="panel-header">
+          <p class="section-tag">Primary Output</p>
+          <h2>Tool result data</h2>
+        </div>
+        <pre id="workbenchPrimaryOutput">Run the selected tool to see actual output.</pre>
+      </section>
+
+      <section class="glass-panel results-panel" id="workbenchSecondaryOutputPanel" hidden>
+        <div class="panel-header">
+          <p class="section-tag">Launch Context</p>
+          <h2>Launch and database details</h2>
+        </div>
+        <pre id="workbenchSecondaryOutput">Workbench context and launch details will appear here.</pre>
+      </section>
+
+      <section class="glass-panel results-panel" id="workbenchLogSection">
+        <div class="panel-header">
+          <p class="section-tag" id="workbenchLogTag">Live Activity</p>
+          <h2 id="workbenchLogTitle">Tool activity and backend events</h2>
+        </div>
+        <pre id="workbenchLogOutput">Tool activity will appear here.</pre>
+      </section>
+
+      <section class="glass-panel content-panel" id="workbenchHistorySection">
+        <div class="panel-header">
+          <p class="section-tag" id="workbenchHistoryTag">Recent Activity</p>
+          <h2 id="workbenchHistoryTitle">Latest backend activity for this lab</h2>
+        </div>
+        <div class="history-list" id="workbenchRecentLogs">
+          <article class="history-item">
+            <strong>No recent activity yet</strong>
+            <p>Run this lab once and recent backend activity will appear here.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div>
+          <strong>Digital Forensics Platform</strong>
+          <p>Focused workbench layouts with aligned forms and tool launch controls.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/services">Services</a>
+          <a href="/contact">Contact</a>
+          <a href="/dashboard">Dashboard</a>
+          <a href="/owner-reset">Owner Recovery</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+  <script src="/static/js/script.js?v=20260420-workbench-cleanup-v2"></script>
+</body>
+</html>

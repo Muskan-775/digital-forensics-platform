@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Digital Forensics Platform</title>
+    <link rel="stylesheet" href="/css/style.css?v=20260410-activity-fix">
+</head>
+<body class="dashboard-page">
+    <div class="page-shell dashboard-shell">
+        <header class="topbar compact site-header dashboard-topbar">
+            <a class="brand-lockup" href="/" aria-label="Digital Forensics Platform home">
+                <span class="brand-mark">DF</span>
+                <span class="brand-text">
+                    <span class="brand-name">Digital Forensics</span>
+                    <span class="brand-subtitle">Platform</span>
+                </span>
+            </a>
+            <nav class="topnav topnav-balanced" aria-label="Primary">
+                <a href="/">Home</a>
+                <a href="/dashboard" class="active">Dashboard</a>
+                <a href="/services">Services</a>
+                <a href="/labs">Tools</a>
+            </nav>
+            <a class="nav-cta" href="/login">Login</a>
+        </header>
+
+        <main class="content-stack dashboard-stack">
+            <section class="glass-panel page-intro">
+                <div class="panel-header">
+                    <p class="section-tag">Dashboard</p>
+                    <h1>Track activity, review evidence, and keep the workflow aligned.</h1>
+                </div>
+                <p class="content-copy">Use one responsive workspace for activity signals and linked evidence without wasting horizontal space.</p>
+                <div class="hero-actions">
+                    <button class="button ghost" data-dashboard-jump="activityPanel" type="button">Jump To Activity</button>
+                </div>
+            </section>
+
+            <section class="dashboard-meta dashboard-summary-strip">
+                <article class="metric-card">
+                    <span>Database</span>
+                    <strong id="dbStatusText">Checking...</strong>
+                    <p id="dbStatusHint">Database activity will appear here after the backend responds.</p>
+                </article>
+                <article class="metric-card">
+                    <span>Analysis Runs</span>
+                    <strong id="historyCount">0</strong>
+                    <p>Saved dashboard investigations.</p>
+                </article>
+                <article class="metric-card">
+                    <span>Evidence Files</span>
+                    <strong id="evidenceCount">0</strong>
+                    <p>Stored evidence records linked to this workspace.</p>
+                </article>
+                <article class="metric-card">
+                    <span>Tool Runs</span>
+                    <strong id="toolRunCount">0</strong>
+                    <p>Tracked direct and workbench tool executions.</p>
+                </article>
+                <article class="metric-card">
+                    <span>Latest Mode</span>
+                    <strong id="latestMode">No runs yet</strong>
+                    <p id="latestRunTime">Run an analysis to populate recent history.</p>
+                </article>
+                <article class="metric-card linked-account-card">
+                    <span>Linked Account</span>
+                    <strong id="linkedAccountEmail">Not signed in</strong>
+                    <p id="linkedAccountHint">Sign in to group dashboard activity by email.</p>
+                </article>
+            </section>
+
+            <section class="glass-panel results-panel dashboard-results-panel" id="activityPanel">
+                <div class="panel-header">
+                    <p class="section-tag">Activity Analysis</p>
+                    <h2>Latest analyzer activity</h2>
+                </div>
+
+                <div class="dashboard-progress-panel dashboard-activity-panel" id="dashboardProgressPanel">
+                    <article class="dashboard-progress-hero dashboard-activity-hero">
+                        <div class="dashboard-progress-copy">
+                            <span class="dashboard-progress-tag">Live Analysis</span>
+                            <h3 id="dashboardProgressTitle">No analyzer activity yet</h3>
+                            <p id="dashboardProgressMessage">Recent analyzer activity will appear here once evidence or analysis data is available.</p>
+                            <div class="dashboard-progress-meta">
+                                <span class="dashboard-progress-chip" id="dashboardProgressSteps">Waiting for analyzer activity</span>
+                                <span class="tool-badge idle" id="dashboardProgressStatus">Waiting</span>
+                            </div>
+                        </div>
+                        <div class="progress-ring tone-idle" id="dashboardOverallProgressRing" aria-label="User activity: idle">
+                            <small class="progress-ring-label">User Activity</small>
+                            <span id="dashboardOverallProgressValue">Idle</span>
+                        </div>
+                    </article>
+
+                    <div class="dashboard-progress-grid dashboard-activity-grid">
+                        <article class="dashboard-progress-card dashboard-activity-card">
+                            <div class="dashboard-progress-card-head">
+                                <div class="progress-ring tone-idle" id="dashboardEvidenceRing" aria-label="Evidence activity: idle">
+                                    <small class="progress-ring-label">Evidence</small>
+                                    <span id="dashboardEvidenceValue">Idle</span>
+                                </div>
+                                <div class="dashboard-progress-card-copy">
+                                    <h3>Evidence Activity</h3>
+                                    <span class="tool-badge idle" id="dashboardEvidenceStatus">Waiting</span>
+                                    <p id="dashboardEvidenceNote">Latest evidence activity will appear here.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="dashboard-progress-card dashboard-activity-card">
+                            <div class="dashboard-progress-card-head">
+                                <div class="progress-ring tone-idle" id="dashboardRunRing" aria-label="Analysis activity: idle">
+                                    <small class="progress-ring-label">Analysis</small>
+                                    <span id="dashboardRunValue">Idle</span>
+                                </div>
+                                <div class="dashboard-progress-card-copy">
+                                    <h3>Analysis Activity</h3>
+                                    <span class="tool-badge idle" id="dashboardRunStatus">Waiting</span>
+                                    <p id="dashboardRunNote">Latest analysis activity will appear here.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="dashboard-progress-card dashboard-activity-card">
+                            <div class="dashboard-progress-card-head">
+                                <div class="progress-ring tone-idle" id="dashboardFindingsRing" aria-label="Findings activity: idle">
+                                    <small class="progress-ring-label">Findings</small>
+                                    <span id="dashboardFindingsValue">Idle</span>
+                                </div>
+                                <div class="dashboard-progress-card-copy">
+                                    <h3>Findings Review</h3>
+                                    <span class="tool-badge idle" id="dashboardFindingsStatus">Waiting</span>
+                                    <p id="dashboardFindingsNote">Latest findings summary will appear here.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="dashboard-progress-card dashboard-activity-card">
+                            <div class="dashboard-progress-card-head">
+                                <div class="progress-ring tone-idle" id="dashboardDeliveryRing" aria-label="Delivery activity: idle">
+                                    <small class="progress-ring-label">Delivery</small>
+                                    <span id="dashboardDeliveryValue">Idle</span>
+                                </div>
+                                <div class="dashboard-progress-card-copy">
+                                    <h3>Output Activity</h3>
+                                    <span class="tool-badge idle" id="dashboardDeliveryStatus">Waiting</span>
+                                    <div class="dashboard-activity-email-card" id="dashboardDeliveryEmail" hidden>
+                                        <span class="dashboard-activity-email-label">Delivery Email</span>
+                                        <span class="dashboard-activity-email-value">No delivery email configured.</span>
+                                    </div>
+                                    <p id="dashboardDeliveryNote">Latest output activity will appear here.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </section>
+
+            <footer class="site-footer">
+                <div>
+                    <strong>Digital Forensics Platform</strong>
+                    <p>Responsive dashboard summaries and aligned activity cards across the dashboard.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="/about">About</a>
+                    <a href="/contact">Contact</a>
+                    <a href="/labs">Tools</a>
+                    <a href="/owner-reset">Owner Recovery</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="/static/js/script.js?v=20260418-output-session"></script>
+</body>
+</html>

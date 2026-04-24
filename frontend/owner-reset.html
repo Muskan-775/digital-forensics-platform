@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Owner Recovery | Digital Forensics Platform</title>
+<link rel="stylesheet" href="/css/style.css?v=20260410-layout-refresh">
+</head>
+<body class="owner-reset-page detail-page">
+  <div class="page-shell">
+    <header class="topbar compact site-header">
+      <a class="brand-lockup" href="/" aria-label="Digital Forensics Platform home">
+        <span class="brand-mark">DF</span>
+        <span class="brand-text">
+          <span class="brand-name">Digital Forensics</span>
+          <span class="brand-subtitle">Platform</span>
+        </span>
+      </a>
+      <nav class="topnav topnav-balanced" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/services">Services</a>
+        <a href="/labs">Tools</a>
+      </nav>
+      <a class="nav-cta" href="/login">Login</a>
+    </header>
+
+    <main class="content-stack">
+      <section class="glass-panel page-intro">
+        <div class="panel-header">
+          <p class="section-tag">Owner Recovery</p>
+          <h1>Reset owner access on this machine.</h1>
+        </div>
+        <p class="content-copy">Recover the owner account locally, keep the workflow moving, and avoid a broken sign-in path.</p>
+      </section>
+
+      <section class="auth-layout">
+        <section class="glass-panel auth-panel">
+          <div class="panel-header">
+            <p class="section-tag">Local Recovery</p>
+            <h2>Restore owner access</h2>
+          </div>
+
+          <div class="secure-chip">Available only from the same machine running this project</div>
+
+          <form id="ownerResetForm" class="contact-form">
+            <label class="field-label" for="ownerResetEmail">Owner Email</label>
+            <input type="email" id="ownerResetEmail" autocomplete="username" value="anshinfotech0427@gmail.com" readonly>
+
+            <label class="field-label" for="ownerResetPassword">New Password</label>
+            <input type="password" id="ownerResetPassword" autocomplete="new-password" placeholder="Create a new owner password with at least 8 characters">
+
+            <div class="action-row">
+              <button class="button primary" type="submit">Reset Owner Access</button>
+              <a class="button ghost" href="/login">Back To Login</a>
+            </div>
+          </form>
+
+          <p id="ownerResetStatus" class="status-line">Set a new owner password here. The project creates accounts locally and does not send passwords by email.</p>
+          <p class="login-note">After reset, the owner account is signed in immediately and redirected into the protected forensic workspace.</p>
+        </section>
+
+        <aside class="glass-panel auth-aside">
+          <div class="panel-header">
+            <p class="section-tag">Recovery Notes</p>
+            <h2>What this fixes</h2>
+          </div>
+
+          <div class="event-list">
+            <article class="event-item">
+              <strong>No email dependency</strong>
+              <p>This project does not use automatic email delivery, so recovery happens directly in the app.</p>
+            </article>
+            <article class="event-item">
+              <strong>Owner-only email</strong>
+              <p>The recovery form is locked to <strong>anshinfotech0427@gmail.com</strong>, which is the configured owner account.</p>
+            </article>
+            <article class="event-item">
+              <strong>User accounts still work</strong>
+              <p>Regular users can continue creating their own accounts with separate email and password combinations.</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <footer class="site-footer">
+        <div>
+          <strong>Digital Forensics Platform</strong>
+          <p>Clear recovery flow, better spacing, and fewer conflicting actions around owner access.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/register">Create Account</a>
+          <a href="/login">Login</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/static/js/script.js?v=20260417-metadata-output"></script>
+</body>
+</html>
